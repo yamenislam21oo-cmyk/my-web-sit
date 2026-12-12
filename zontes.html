@@ -1,0 +1,1197 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zontes Hub | أسعار ومواصفات دراجات زونتس (150 - 703 سي سي)</title>
+  <style>
+    :root {
+      --bg-base: #070a0f;
+      --bg-elevated: #0e141f;
+      --bg-card: #131b29;
+      --bg-card-hover: #182336;
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-active: rgba(0, 194, 255, 0.55);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-dim: #64748b;
+      --zontes-cyan: #00c2ff;
+      --zontes-blue: #0077ff;
+      --zontes-orange: #ff5e1a;
+      --price-green: #10b981;
+      --yt-red: #ef4444;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-card: 0 18px 40px -15px rgba(0, 0, 0, 0.75);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 85% 5%, rgba(0, 194, 255, 0.12), transparent 35%),
+        radial-gradient(circle at 10% 20%, rgba(255, 94, 26, 0.08), transparent 35%),
+        var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 24px 18px 60px;
+    }
+
+    .brand-header {
+      position: relative;
+      background: linear-gradient(135deg, #0d1422 0%, #141e30 55%, #0b101b 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 22px;
+      padding: 32px 24px;
+      margin-bottom: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .brand-header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--zontes-orange), var(--zontes-cyan), var(--zontes-blue));
+    }
+
+    .brand-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--zontes-cyan), var(--zontes-blue));
+      color: #04111d;
+      font-weight: 900;
+      font-size: 1.5rem;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 24px rgba(0, 194, 255, 0.4);
+    }
+
+    .brand-logo-text h1 {
+      font-size: clamp(1.4rem, 2.8vw, 2.1rem);
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .brand-logo-text h1 span {
+      color: var(--zontes-cyan);
+    }
+
+    .brand-logo-text p {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    .market-badge {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .kpi-item {
+      background: rgba(7, 10, 15, 0.65);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .kpi-item .kpi-val {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--zontes-cyan);
+      display: block;
+    }
+
+    .kpi-item .kpi-lbl {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .control-panel {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      margin-bottom: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .search-sort-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .search-wrapper {
+      flex: 1 1 320px;
+    }
+
+    .search-wrapper input {
+      width: 100%;
+      background: var(--bg-base);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 11px 15px;
+      border-radius: var(--radius-md);
+      font-size: 0.94rem;
+      outline: none;
+    }
+
+    .search-wrapper input:focus {
+      border-color: var(--zontes-cyan);
+      box-shadow: 0 0 0 3px rgba(0, 194, 255, 0.14);
+    }
+
+    .sort-wrapper select {
+      background: var(--bg-base);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      font-size: 0.9rem;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pills-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-btn {
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.87rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .pill-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--zontes-cyan);
+    }
+
+    .pill-btn.active {
+      background: linear-gradient(135deg, var(--zontes-cyan), var(--zontes-blue));
+      color: #03131f;
+      border-color: transparent;
+      font-weight: 800;
+    }
+
+    .counter-text {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .models-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(365px, 1fr));
+      gap: 22px;
+    }
+
+    .model-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      box-shadow: 0 10px 25px -12px rgba(0, 0, 0, 0.6);
+    }
+
+    .model-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--border-active);
+      background: var(--bg-card-hover);
+      box-shadow: 0 20px 35px -15px rgba(0, 194, 255, 0.22);
+    }
+
+    .card-media {
+      position: relative;
+      height: 220px;
+      background: linear-gradient(135deg, #0d1626 0%, #070a10 100%);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .model-card:hover .card-media img {
+      transform: scale(1.04);
+    }
+
+    .badge-category {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 2;
+      background: rgba(7, 10, 15, 0.88);
+      backdrop-filter: blur(6px);
+      color: var(--zontes-cyan);
+      border: 1px solid rgba(0, 194, 255, 0.4);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .badge-hp {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 2;
+      background: rgba(255, 94, 26, 0.92);
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .card-body {
+      padding: 18px;
+      flex-grow: 1;
+    }
+
+    .model-title {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+
+    .model-subtitle {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .price-banner {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      margin-bottom: 14px;
+    }
+
+    .price-banner-label {
+      display: block;
+      font-size: 0.75rem;
+      color: #a7f3d0;
+      margin-bottom: 2px;
+    }
+
+    .price-banner-value {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--price-green);
+    }
+
+    .mini-specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .mini-spec {
+      background: rgba(7, 10, 15, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+
+    .mini-spec span {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--text-dim);
+    }
+
+    .mini-spec strong {
+      font-size: 0.85rem;
+      color: var(--text-primary);
+    }
+
+    .features-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .feat-tag {
+      background: rgba(0, 194, 255, 0.08);
+      color: #bae6fd;
+      border: 1px solid rgba(0, 194, 255, 0.2);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+    }
+
+    .card-footer {
+      padding: 14px 18px 18px;
+      border-top: 1px solid var(--border-subtle);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .btn-card {
+      text-align: center;
+      text-decoration: none;
+      font-size: 0.83rem;
+      font-weight: 700;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-base);
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-card:hover {
+      border-color: var(--zontes-cyan);
+      color: var(--zontes-cyan);
+    }
+
+    .btn-details {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, rgba(0, 194, 255, 0.16), rgba(0, 119, 255, 0.16));
+      border-color: rgba(0, 194, 255, 0.45);
+      color: #e0f2fe;
+    }
+
+    .btn-details:hover {
+      background: linear-gradient(135deg, var(--zontes-cyan), var(--zontes-blue));
+      color: #03131f;
+    }
+
+    .btn-youtube {
+      border-color: rgba(239, 68, 68, 0.4);
+      color: #fca5a5;
+    }
+
+    .btn-youtube:hover {
+      background: rgba(239, 68, 68, 0.16);
+      border-color: var(--yt-red);
+      color: #ffffff;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 6, 12, 0.84);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 1000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-active);
+      border-radius: 20px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.85);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 16px;
+    }
+
+    .modal-head h2 {
+      font-size: 1.45rem;
+      color: var(--zontes-cyan);
+    }
+
+    .close-modal {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .modal-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+    }
+
+    .modal-table th,
+    .modal-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      text-align: right;
+    }
+
+    .modal-table th {
+      width: 34%;
+      color: var(--text-secondary);
+      background: rgba(7, 10, 15, 0.45);
+    }
+
+    .modal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .empty-msg {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 46px 20px;
+      background: var(--bg-elevated);
+      border: 1px dashed var(--border-subtle);
+      border-radius: var(--radius-lg);
+      color: var(--text-secondary);
+    }
+
+    .site-footer {
+      margin-top: 34px;
+      padding: 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .site-footer a {
+      color: var(--zontes-cyan);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="brand-header">
+      <div class="brand-top-row">
+        <div class="brand-logo">
+          <div class="logo-mark">Z</div>
+          <div class="brand-logo-text">
+            <h1><span>Zontes Hub</span></h1>
+            <p>المواصفات الفنية الدقيقة، القوة الحصانية، أسعار السوق في مصر (ديسمبر 2026)، ويكيبيديا كومنز، ومراجعات يوتيوب</p>
+          </div>
+        </div>
+        <div class="market-badge">أسعار السوق المصري • ديسمبر 2026</div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-item">
+          <span class="kpi-val" id="kpiCount">14</span>
+          <span class="kpi-lbl">موديل وطراز مغطى بالكامل</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-val">150 – 703 CC</span>
+          <span class="kpi-lbl">من الفئة الاقتصادية حتى 3 سلندر</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-val">16.0 – 100.6 HP</span>
+          <span class="kpi-lbl">نطاق القوة الحصانية للمحركات</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-val">ديسمبر 2026</span>
+          <span class="kpi-lbl">مراجعة أسعار الإعلانات والمتاجر بمصر</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="control-panel">
+      <div class="search-sort-row">
+        <div class="search-wrapper">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="ابحث باسم الموديل أو المواصفات (مثال: 150X، U1، 310، GK350، 350E، 368G، 552، 703RR)..."
+          />
+        </div>
+        <div class="sort-wrapper">
+          <select id="sortSelect" aria-label="ترتيب الموديلات">
+            <option value="cc-asc">الترتيب: من الأصغر للأكبر (CC)</option>
+            <option value="cc-desc">الترتيب: من الأكبر للأصغر (CC)</option>
+            <option value="hp-desc">الترتيب: الأعلى قوة حصانية (HP)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-pills">
+        <div class="pills-group" id="categoryPills">
+          <button class="pill-btn active" data-cat="all">جميع الفئات</button>
+          <button class="pill-btn" data-cat="150">فئة 150 - 155 سي سي</button>
+          <button class="pill-btn" data-cat="300">فئة 310 - 368 سي سي</button>
+          <button class="pill-btn" data-cat="500">فئة 531 - 552 سي سي</button>
+          <button class="pill-btn" data-cat="700">فئة 703 سي سي (3 سلندر)</button>
+        </div>
+        <div class="counter-text" id="counterText">عرض 14 موديل</div>
+      </div>
+    </section>
+
+    <main class="models-grid" id="modelsGrid"></main>
+
+    <footer class="site-footer">
+      <p>
+        الأسعار تعبر عن متوسط أسعار الإعلانات والمتاجر المتداولة في السوق المصري خلال ديسمبر 2026 وتختلف حسب الحالة وسنة الصنع والتوفر.
+        تصنيف الصور على ويكيبيديا كومنز:
+        <a href="https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles" target="_blank" rel="noopener">
+          Wikimedia Commons - Zontes Motorcycles
+        </a>
+      </p>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="detailsModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <h2 id="modalTitle">اسم الموديل</h2>
+          <p id="modalSub" style="color: var(--text-secondary); font-size: 0.88rem;"></p>
+        </div>
+        <button class="close-modal" id="closeModalBtn" aria-label="إغلاق">✕</button>
+      </div>
+      <table class="modal-table" id="modalSpecsTable"></table>
+      <div class="modal-links" id="modalLinks"></div>
+    </div>
+  </div>
+
+  <script>
+    const zontesModels = [
+      {
+        id: "150x",
+        name: "Zontes 150X",
+        subtitle: "كروس أوفر / أدفنتشر خفيف للمدينة والطرق المتنوعة",
+        category: "150",
+        ccNum: 150,
+        hpNum: 17.7,
+        cc: "149.5 سي سي (1 سلندر، 4 صباب)",
+        hp: "17.7 حصان @ 9,000 لفة/دقيقة",
+        torque: "16 نيوتن.متر @ 7,500 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "6 سرعات مانيوال مع سليبر كلاتش",
+        fuelTank: "12 لتر تقريباً",
+        brakes: "ديسك أمامي وخلفي + ABS مزدوج",
+        electronics: "شاشة TFT رقمية، إضاءة LED كاملة، تشغيل بدون مفتاح Keyless",
+        priceEgypt: "ديسمبر 2026: ~95,000 – 112,000 ج.م (جديد وكسر زيرو حسب الفئة)",
+        features: ["تبريد مياه", "ABS مزدوج", "Keyless", "شاشة TFT"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/2026%20Zontes%20150X.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes_155_U1.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+150X+review",
+        specSourceUrl: "https://www.contactcars.com/ar/new-motorcycles/zontes"
+      },
+      {
+        id: "155u-u1",
+        name: "Zontes 155U / 155U1",
+        subtitle: "نيكيد ستريت فايتر / هايبر موتارد خفيف الوزن",
+        category: "150",
+        ccNum: 155,
+        hpNum: 18.8,
+        cc: "155 سي سي (1 سلندر، SOHC 4 صباب)",
+        hp: "17.4 – 18.8 حصان @ 9,250 لفة/دقيقة",
+        torque: "16 نيوتن.متر @ 7,500 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "6 سرعات مانيوال + Slipper Clutch",
+        fuelTank: "12.5 لتر",
+        brakes: "ABS ثنائي القنوات (Bosch)",
+        electronics: "مساعدين أماميين مقلوبين USD، أزرار مضيئة، شواحن USB سريعة",
+        priceEgypt: "ديسمبر 2026: ~68,000 – 92,000 ج.م (حسب الموديل والحالة والكيلومترات)",
+        features: ["مساعدين USD", "Bosch ABS", "سليبر كلاتش", "Keyless 2.5"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes_155_U1.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20155%20G1.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/watch?v=kcsWVGhi5VU",
+        specSourceUrl: "https://www.contactcars.com/ar/new-motorcycles/zontes"
+      },
+      {
+        id: "155g1",
+        name: "Zontes 155G1 Scrambler",
+        subtitle: "نيو-رترو سكرامبلر بتصميم كلاسيكي وتجهيزات حديثة",
+        category: "150",
+        ccNum: 155,
+        hpNum: 18.5,
+        cc: "155 سي سي (1 سلندر، تبريد سائل)",
+        hp: "18.5 حصان @ 9,250 لفة/دقيقة",
+        torque: "16 نيوتن.متر @ 7,500 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "6 سرعات مانيوال",
+        fuelTank: "20 لتر (مدى طويل جداً)",
+        brakes: "ABS مزدوج + حماية جانبية للهيكل Crash Bars",
+        electronics: "شاشة LCD، إضاءة LED دائرية، كاوتش نقشة مزدوجة للطرق الممهدة والوعرة",
+        priceEgypt: "ديسمبر 2026: ~78,000 – 98,000 ج.م (حسب السنة والحالة)",
+        features: ["تانك 20 لتر", "Crash Bars", "ABS", "تصميم سكرامبلر"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20155%20G1.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes_155_U1.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+155+G1+review",
+        specSourceUrl: "https://www.contactcars.com/ar/new-motorcycles/zontes"
+      },
+      {
+        id: "d155-m155",
+        name: "Zontes D155 / M155 Scooter",
+        subtitle: "ماكسي سكوتر رياضي مدمج للمدينة",
+        category: "150",
+        ccNum: 155,
+        hpNum: 16.0,
+        cc: "155 سي سي (1 سلندر، حقن إلكتروني Bosch)",
+        hp: "~16 حصان",
+        torque: "~14.8 نيوتن.متر",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "أوتوماتيك CVT",
+        fuelTank: "12 لتر",
+        brakes: "ABS ثنائي القنوات + تراكشن كنترول TCS",
+        electronics: "شاشة TFT ملونة، مراقبة ضغط الإطارات TPMS، تشغيل بدون مفتاح",
+        priceEgypt: "ديسمبر 2026: ~88,000 – 115,000 ج.م (حسب الطراز D أو M والحالة)",
+        features: ["CVT أوتوماتيك", "TCS + ABS", "TPMS", "شاشة TFT"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20155%20M.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Zontes%20350E.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+155D+155M+scooter+review",
+        specSourceUrl: "https://www.contactcars.com/ar/new-motorcycles/zontes"
+      },
+      {
+        id: "310r-310x",
+        name: "Zontes 310R / 310X",
+        subtitle: "نيكيد ستريت فايتر (310R) وسبورت تورينج بانسيابية كاملة (310X)",
+        category: "300",
+        ccNum: 312,
+        hpNum: 35.0,
+        cc: "312 سي سي (1 سلندر، DOHC 4 صباب)",
+        hp: "34.9 – 35 حصان @ 9,500 لفة/دقيقة",
+        torque: "30 نيوتن.متر @ 7,500 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "6 سرعات مانيوال",
+        fuelTank: "15 لتر (310R) / 19 لتر (310X)",
+        brakes: "Bosch ABS مزدوج",
+        electronics: "فتح التانك والكرسي كهربائياً، زجاج أمامي كهربائي في 310X، وضعيتان Eco/Sport",
+        priceEgypt: "ديسمبر 2026: ~105,000 – 130,000 ج.م (مستعمل نظيف وكسر زيرو)",
+        features: ["35 حصان", "Eco / Sport", "فتح كهربائي", "Bosch ABS"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20310X.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20310%20R.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/watch?v=7bIlGBit1Bs",
+        specSourceUrl: "https://www.contactcars.com/ar/new-motorcycles/zontes"
+      },
+      {
+        id: "310t-310m",
+        name: "Zontes 310T / 310M",
+        subtitle: "أدفنتشر تورينج (310T) وماكسي سكوتر رياضي (310M)",
+        category: "300",
+        ccNum: 312,
+        hpNum: 35.0,
+        cc: "312 سي سي (1 سلندر، DOHC 4 صباب)",
+        hp: "33.3 – 35 حصان",
+        torque: "30 – 32 نيوتن.متر",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "6 سرعات في 310T / أوتوماتيك CVT في 310M",
+        fuelTank: "19 لتر في 310T / 12 لتر في 310M",
+        brakes: "Bosch ABS ثنائي القنوات",
+        electronics: "حمايات هيكل وتجهيز شنط سفر في 310T، وشاشة TFT ملونة في 310M",
+        priceEgypt: "ديسمبر 2026: ~110,000 – 145,000 ج.م (حسب الطراز 310T أو 310M والحالة)",
+        features: ["312 CC", "TFT ملونة", "Bosch ABS", "تجهيز سفر"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20310%20T.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20310X.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+310T+310M+review",
+        specSourceUrl: "https://www.contactcars.com/ar/new-motorcycles/zontes"
+      },
+      {
+        id: "gk350",
+        name: "Zontes GK350",
+        subtitle: "كافيه ريسر / سكرامبلر فاخر بجنوط سلك تيوبلس",
+        category: "300",
+        ccNum: 348,
+        hpNum: 39.4,
+        cc: "348 سي سي (1 سلندر، DOHC)",
+        hp: "38.2 – 39.4 حصان @ 9,500 لفة/دقيقة",
+        torque: "32.8 نيوتن.متر @ 7,500 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "6 سرعات مانيوال مع سليبر كلاتش",
+        fuelTank: "17 لتر",
+        brakes: "كاليبر أمامي J.Juan رباعي البساتم + ABS ثنائي",
+        electronics: "جنوط سلك بدون إطار داخلي Tubeless، شاشة TFT مع انعكاس الشاشة، مستشعر ضغط إطارات",
+        priceEgypt: "ديسمبر 2026: ~125,000 – 155,000 ج.م (حسب الحالة وسنة الصنع)",
+        features: ["39.4 حصان", "فرامل J.Juan", "جنوط Tubeless", "TPMS"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20GK350.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20350%20GK.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+GK350+review",
+        specSourceUrl: "https://www.contactcars.com/ar/new-motorcycles/zontes"
+      },
+      {
+        id: "350e-t350",
+        name: "Zontes 350E / T350 / S350",
+        subtitle: "ماكسي سكوتر للرحلات الطويلة (350E) وأدفنتشر/رياضي (T350 / S350)",
+        category: "300",
+        ccNum: 349,
+        hpNum: 36.7,
+        cc: "349 سي سي (1 سلندر، تبريد سائل)",
+        hp: "36.7 حصان @ 7,500 لفة/دقيقة",
+        torque: "38 نيوتن.متر @ 6,000 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "CVT في 350E / 6 سرعات في T350 وS350",
+        fuelTank: "16 لتر في 350E / 19 لتر في T350",
+        brakes: "ABS مزدوج + نظام التحكم في الجر TCS",
+        electronics: "مساحة تخزين أسفل المقعد تتسع لخوذتين في 350E، زجاج كهربائي، مقابض مدفأة",
+        priceEgypt: "ديسمبر 2026: ~160,000 – 190,000 ج.م (حسب الطراز E أو T والحالة)",
+        features: ["عزم 38 نيوتن.متر", "TCS + ABS", "مقابض مدفأة", "مساحة خوذتين"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Zontes%20350E.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Zontes%20368G.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+350E+review",
+        specSourceUrl: "https://www.contactcars.com/ar/new-motorcycles/zontes"
+      },
+      {
+        id: "368g-368e",
+        name: "Zontes 368G / 368E / 368K",
+        subtitle: "أحدث جيل ماكسي سكوتر وكروس أدفنتشر (368G للطرق الوعرة)",
+        category: "300",
+        ccNum: 368,
+        hpNum: 39.0,
+        cc: "367.6 – 368 سي سي (1 سلندر، انضغاط عالي)",
+        hp: "38.7 – 39 حصان @ 7,500 لفة/دقيقة",
+        torque: "40 نيوتن.متر @ 6,000 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "أوتوماتيك CVT مطور",
+        fuelTank: "17.5 لتر",
+        brakes: "ABS قابل للفصل على العجلة الخلفية في 368G + نظام TCS",
+        electronics: "كاميرات أمامية وخلفية مدمجة DVR، مساعدين بضبط يدوي، شاشة TFT 8 بوصة",
+        priceEgypt: "ديسمبر 2026: ~205,000 – 255,000 ج.م (جديد وتجار في مصر حسب الفئة E/G/K)",
+        features: ["عزم 40 نيوتن.متر", "كاميرات DVR", "شاشة 8 بوصة", "ABS قابل للفصل"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Zontes%20368G.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Zontes%20350E.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+368G+review",
+        specSourceUrl: "https://www.dubizzle.com.eg/vehicles/motorcycles-accessories/zontes/"
+      },
+      {
+        id: "552g-enduro",
+        name: "Zontes 552G Enduro / Adventure",
+        subtitle: "ماكسي كروس أدفنتشر بمحرك 2 سلندر متوازي 531 سي سي",
+        category: "500",
+        ccNum: 531,
+        hpNum: 51.6,
+        cc: "531 سي سي (2 سلندر متوازي Parallel-Twin)",
+        hp: "47.6 – 51.6 حصان @ 7,500 لفة/دقيقة",
+        torque: "56 نيوتن.متر @ 5,500 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "أوتوماتيك CVT مطور للفئة المتوسطة",
+        fuelTank: "17 لتر",
+        brakes: "ديسك مزدوج أمامي + ABS + TCS",
+        electronics: "جنوط سلك للطرق الوعرة، مثبت سرعة Cruise Control، شاشة TFT كبيرة",
+        priceEgypt: "ديسمبر 2026: ~265,000 – 295,000 ج.م (تقديري / استيراد خاص حسب التوفر)",
+        features: ["2 سلندر 531cc", "عزم 56 نيوتن.متر", "مثبت سرعة", "TCS + ABS"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20552G%20Enduro.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Zontes%20368G.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/watch?v=3bWkI0a29qw&vl=ar",
+        specSourceUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles"
+      },
+      {
+        id: "552s-552z",
+        name: "Zontes 552S / 552Z",
+        subtitle: "ماكسي سكوتر رياضي وتورينج 2 سلندر 531 سي سي",
+        category: "500",
+        ccNum: 531,
+        hpNum: 51.6,
+        cc: "531 سي سي (2 سلندر متوازي Parallel-Twin)",
+        hp: "51.6 حصان @ 7,500 لفة/دقيقة",
+        torque: "56 نيوتن.متر @ 5,500 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "CVT رياضي",
+        fuelTank: "17 لتر",
+        brakes: "فرامل مزدوجة أمامية + ABS + تراكشن كنترول",
+        electronics: "زجاج أمامي كهربائي، أوضاع قيادة متعددة، مقابض ومقعد مدفأ",
+        priceEgypt: "ديسمبر 2026: ~260,000 – 290,000 ج.م (تقديري / استيراد خاص حسب التوفر)",
+        features: ["51.6 حصان", "2 سلندر", "زجاج كهربائي", "TCS + ABS"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20552G%20Enduro.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Zontes%20350E.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+552+review",
+        specSourceUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles"
+      },
+      {
+        id: "703f",
+        name: "Zontes 703F Adventure",
+        subtitle: "أدفنتشر تورينج بمحرك 3 سلندر 699 سي سي للرحلات الطويلة",
+        category: "700",
+        ccNum: 699,
+        hpNum: 96.0,
+        cc: "699 سي سي (3 سلندر Inline-Three، DOHC)",
+        hp: "95 – 96 حصان @ 10,000 لفة/دقيقة",
+        torque: "76 نيوتن.متر @ 7,500 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "6 سرعات + Quickshifter صعوداً + سليبر كلاتش",
+        fuelTank: "22 لتر",
+        brakes: "فرامل J.Juan مزدوجة أمامية + ABS + TCS",
+        electronics: "مساعدين Marzocchi قابلين للضبط، جنوط سلك 21/18 بوصة، كاميرات أمامية وخلفية",
+        priceEgypt: "ديسمبر 2026: ~290,000 – 345,000 ج.م (حسب التوفر وتجهيز الشنط)",
+        features: ["3 سلندر 96HP", "مساعدين Marzocchi", "Quickshifter", "تانك 22 لتر"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Zontes%20703F.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20703RR%202027.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+703F+review",
+        specSourceUrl: "https://www.dubizzle.com.eg/vehicles/motorcycles-accessories/zontes/"
+      },
+      {
+        id: "703rr",
+        name: "Zontes 703RR SuperSport",
+        subtitle: "دراجة سوبر سبورت رياضية بالكامل بمحرك 3 سلندر 100.6 حصان",
+        category: "700",
+        ccNum: 699,
+        hpNum: 100.6,
+        cc: "699 سي سي (3 سلندر Inline-Three، 12 صباب)",
+        hp: "95 – 100.6 حصان @ 11,200 لفة/دقيقة",
+        torque: "74.5 نيوتن.متر @ 8,500 لفة/دقيقة",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "6 سرعات + Quickshifter + Slipper Clutch",
+        fuelTank: "16 لتر",
+        brakes: "ديسك مزدوج 300 مم بكاليبرات J.Juan Radial + ABS",
+        electronics: "شاسي ألومنيوم مزدوج، مساعدين Marzocchi، أجنحة هوائية Winglets، شاشة TFT رياضية",
+        priceEgypt: "ديسمبر 2026: ~300,000 – 335,000 ج.م (جديد وكسر زيرو بالمعارض)",
+        features: ["100.6 حصان", "شاسي ألومنيوم", "Marzocchi", "Winglets"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20703RR%202027.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Zontes%20703F.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+703RR+review",
+        specSourceUrl: "https://www.dubizzle.com.eg/vehicles/motorcycles-accessories/zontes/"
+      },
+      {
+        id: "703r-703t",
+        name: "Zontes 703R / 703T",
+        subtitle: "نيكيد ستريت فايتر وسبورت تورينج بنفس منصة الـ 3 سلندر",
+        category: "700",
+        ccNum: 699,
+        hpNum: 95.0,
+        cc: "699 سي سي (3 سلندر Inline-Three)",
+        hp: "~95 حصان @ 10,000 لفة/دقيقة",
+        torque: "~74.5 – 76 نيوتن.متر",
+        cooling: "تبريد سائل (Liquid-Cooled)",
+        transmission: "6 سرعات + Quickshifter + Slipper Clutch",
+        fuelTank: "16 – 20 لتر (حسب الفئة R أو T)",
+        brakes: "ABS مزدوج + تراكشن كنترول TCS",
+        electronics: "وضعية قيادة مريحة للطرق السريعة والمدينة مع كافة تجهيزات زونتس الذكية",
+        priceEgypt: "ديسمبر 2026: ~295,000 – 330,000 ج.م (حسب التوفر والفئة)",
+        features: ["3 سلندر 699cc", "Quickshifter", "TCS + ABS", "شاشة TFT"],
+        imgUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Zontes%20703RR%202027.jpg?width=800",
+        fallbackImg: "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Zontes%20703F.jpg?width=800",
+        wikiUrl: "https://commons.wikimedia.org/wiki/Category:Zontes_motorcycles",
+        youtubeUrl: "https://www.youtube.com/results?search_query=Zontes+703R+review",
+        specSourceUrl: "https://www.dubizzle.com.eg/vehicles/motorcycles-accessories/zontes/"
+      }
+    ];
+
+    const modelsGrid = document.getElementById("modelsGrid");
+    const searchInput = document.getElementById("searchInput");
+    const sortSelect = document.getElementById("sortSelect");
+    const categoryPills = document.querySelectorAll(".pill-btn");
+    const counterText = document.getElementById("counterText");
+    const kpiCount = document.getElementById("kpiCount");
+
+    const detailsModal = document.getElementById("detailsModal");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalSub = document.getElementById("modalSub");
+    const modalSpecsTable = document.getElementById("modalSpecsTable");
+    const modalLinks = document.getElementById("modalLinks");
+
+    let selectedCategory = "all";
+    let searchQuery = "";
+    let sortBy = "cc-asc";
+
+    kpiCount.textContent = String(zontesModels.length);
+
+    function openModelModal(modelId) {
+      const model = zontesModels.find((item) => item.id === modelId);
+      if (!model) return;
+
+      modalTitle.textContent = model.name;
+      modalSub.textContent = model.subtitle;
+
+      const rows = [
+        ["السعة اللترية والمحرك", model.cc],
+        ["القوة الحصانية (Horsepower)", model.hp],
+        ["أقصى عزم دوران (Torque)", model.torque],
+        ["نظام التبريد", model.cooling],
+        ["ناقل الحركة", model.transmission],
+        ["سعة خزان الوقود", model.fuelTank],
+        ["نظام الفرامل والأمان", model.brakes],
+        ["التجهيزات والإلكترونيات", model.electronics],
+        ["السعر في مصر (ديسمبر 2026)", model.priceEgypt]
+      ];
+
+      modalSpecsTable.innerHTML = rows
+        .map(
+          ([label, val]) => `
+          <tr>
+            <th>${label}</th>
+            <td>${val}</td>
+          </tr>
+        `
+        )
+        .join("");
+
+      modalLinks.innerHTML = `
+        <a class="btn-card" href="${model.wikiUrl}" target="_blank" rel="noopener">صفحة الصور على ويكيبيديا كومنز</a>
+        <a class="btn-card btn-youtube" href="${model.youtubeUrl}" target="_blank" rel="noopener">مراجعات الفيديو على يوتيوب</a>
+        <a class="btn-card" href="${model.specSourceUrl}" target="_blank" rel="noopener">مصدر الأسعار والسوق</a>
+      `;
+
+      detailsModal.classList.add("open");
+    }
+
+    function closeModal() {
+      detailsModal.classList.remove("open");
+    }
+
+    function handleImgFallback(imgEl, fallbackUrl, modelName, ccNum) {
+      if (!imgEl.dataset.triedFallback && fallbackUrl) {
+        imgEl.dataset.triedFallback = "true";
+        imgEl.src = fallbackUrl;
+        return;
+      }
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0d192e"/>
+              <stop offset="100%" stop-color="#070a0f"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="440" fill="url(#g)"/>
+          <circle cx="400" cy="220" r="140" fill="none" stroke="#00c2ff" stroke-opacity="0.2" stroke-width="2"/>
+          <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" fill="#00c2ff" font-family="Segoe UI, sans-serif" font-size="34" font-weight="bold">${modelName}</text>
+          <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="20">ZONTES HUB • ${ccNum} CC</text>
+        </svg>
+      `;
+      imgEl.onerror = null;
+      imgEl.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    function renderModels() {
+      const q = searchQuery.trim().toLowerCase();
+
+      let filtered = zontesModels.filter((m) => {
+        const matchCat = selectedCategory === "all" || m.category === selectedCategory;
+        const blob = [
+          m.name,
+          m.subtitle,
+          m.cc,
+          m.hp,
+          m.torque,
+          m.electronics,
+          m.priceEgypt,
+          m.features.join(" ")
+        ]
+          .join(" ")
+          .toLowerCase();
+        const matchSearch = !q || blob.includes(q);
+        return matchCat && matchSearch;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortBy === "cc-asc") return a.ccNum - b.ccNum;
+        if (sortBy === "cc-desc") return b.ccNum - a.ccNum;
+        if (sortBy === "hp-desc") return b.hpNum - a.hpNum;
+        return 0;
+      });
+
+      counterText.textContent = `عرض ${filtered.length} من أصل ${zontesModels.length} موديل`;
+
+      if (filtered.length === 0) {
+        modelsGrid.innerHTML = `
+          <div class="empty-msg">
+            لا توجد موديلات مطابقة لعبارة البحث الحالية. جرّب البحث برقم السعة (مثل 310 أو 368 أو 703).
+          </div>
+        `;
+        return;
+      }
+
+      modelsGrid.innerHTML = filtered
+        .map((m) => {
+          const tagsHtml = m.features
+            .map((feat) => `<span class="feat-tag">${feat}</span>`)
+            .join("");
+
+          return `
+            <article class="model-card">
+              <div>
+                <div class="card-media">
+                  <span class="badge-category">${m.ccNum} CC</span>
+                  <span class="badge-hp">${m.hpNum} HP</span>
+                  <img
+                    src="${m.imgUrl}"
+                    alt="${m.name}"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    onerror="handleImgFallback(this, '${m.fallbackImg}', '${m.name.replace(/'/g, "\\'")}', '${m.ccNum}')"
+                  />
+                </div>
+
+                <div class="card-body">
+                  <h2 class="model-title">${m.name}</h2>
+                  <p class="model-subtitle">${m.subtitle}</p>
+
+                  <div class="price-banner">
+                    <span class="price-banner-label">السعر المتداول في السوق المصري (ديسمبر 2026):</span>
+                    <span class="price-banner-value">${m.priceEgypt}</span>
+                  </div>
+
+                  <div class="mini-specs-grid">
+                    <div class="mini-spec">
+                      <span>المحرك والسعة</span>
+                      <strong>${m.cc}</strong>
+                    </div>
+                    <div class="mini-spec">
+                      <span>القوة الحصانية</span>
+                      <strong>${m.hp}</strong>
+                    </div>
+                    <div class="mini-spec">
+                      <span>العزم والتبريد</span>
+                      <strong>${m.torque}</strong>
+                    </div>
+                    <div class="mini-spec">
+                      <span>ناقل الحركة والفرامل</span>
+                      <strong>${m.transmission}</strong>
+                    </div>
+                  </div>
+
+                  <div class="features-tags">${tagsHtml}</div>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <button class="btn-card btn-details" type="button" onclick="openModelModal('${m.id}')">
+                  عرض كافة المواصفات والتفاصيل الدقيقة
+                </button>
+                <a class="btn-card" href="${m.wikiUrl}" target="_blank" rel="noopener">
+                  ويكيبيديا كومنز
+                </a>
+                <a class="btn-card btn-youtube" href="${m.youtubeUrl}" target="_blank" rel="noopener">
+                  مراجعات يوتيوب
+                </a>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    categoryPills.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        categoryPills.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedCategory = btn.dataset.cat;
+        renderModels();
+      });
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderModels();
+    });
+
+    sortSelect.addEventListener("change", (e) => {
+      sortBy = e.target.value;
+      renderModels();
+    });
+
+    closeModalBtn.addEventListener("click", closeModal);
+    detailsModal.addEventListener("click", (e) => {
+      if (e.target === detailsModal) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeModal();
+    });
+
+    renderModels();
+  </script>
+</body>
+</html>
